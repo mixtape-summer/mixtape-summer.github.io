@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>miXtape — Hits from the 80s, 90s &amp; 2000s</title>
+  <meta name="description" content="miXtape is a live party band playing the hits of the 80s, 90s and 2000s.">
+  <meta property="og:title" content="miXtape">
+  <meta property="og:description" content="The 80s. The 90s. The 2000s. All on one tape.">
+  <meta property="og:image" content="https://mixtape-summer.github.io/assets/img/IMG_20260718_193840.jpg">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#0b0618">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📼</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Monoton&family=Permanent+Marker&family=Rubik:wght@400;600;800&family=VT323&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="scanlines" aria-hidden="true"></div>
+
+  <!-- ============ HERO: 80s synthwave + VHS HUD ============ -->
+  <header class="hero" id="top">
+    <div class="hud hud-tl" aria-hidden="true"><span class="blink">●</span> PLAY ▶</div>
+    <div class="hud hud-tr" aria-hidden="true">SP <span id="hud-time">0:00:00</span></div>
+    <div class="hud hud-bl" aria-hidden="true">CH 03</div>
+    <div class="hud hud-br" aria-hidden="true" id="hud-date">NOV.29 2026</div>
+
+    <div class="sky" aria-hidden="true">
+      <div class="sun"></div>
+      <div class="stars"></div>
+    </div>
+    <div class="grid-floor" aria-hidden="true"></div>
+
+    <div class="hero-content">
+      <h1 class="logo-wrap">
+        <img src="assets/img/logo-white.png" alt="miXtape" class="logo" width="1400" height="900">
+      </h1>
+      <p class="tagline">
+        <span class="era era-80">the 80s</span>
+        <span class="era era-90">the 90s</span>
+        <span class="era era-00">the 2000s</span>
+      </p>
+      <p class="sub">all on one tape. live. loud. no skips.</p>
+      <div class="cta-row">
+        <a class="btn-aqua" href="#book">Book the band</a>
+        <a class="btn-aqua btn-aqua--pink" href="#tapes">▶ Watch clips</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ============ 90s TICKER ============ -->
+  <div class="ticker" role="marquee" aria-label="News ticker">
+    <div class="ticker-track" id="ticker"></div>
+  </div>
+
+  <main>
+    <!-- ============ ABOUT: Win9x window ============ -->
+    <section id="about" class="section">
+      <div class="about-grid">
+        <div class="win" data-reveal>
+          <div class="win-title">
+            <span>📝 README.TXT - Notepad</span>
+            <span class="win-btns"><i>_</i><i>□</i><i>×</i></span>
+          </div>
+          <div class="win-menu"><u>F</u>ile <u>E</u>dit <u>S</u>earch <u>H</u>elp</div>
+          <div class="win-body notepad" id="about-text"></div>
+        </div>
+        <figure class="polaroid tilt-r" data-reveal>
+          <img src="assets/img/IMG_20260718_193840_sm.jpg" data-full="assets/img/IMG_20260718_193840.jpg" alt="The five members of miXtape posing on stage" loading="lazy" class="zoomable">
+          <figcaption>the whole crew ♥</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ============ LINEUP: 2000s profile "Top 5" ============ -->
+    <section id="band" class="section">
+      <h2 class="neon-h"><span>The Lineup</span></h2>
+      <div class="profile-box" data-reveal>
+        <div class="profile-head">miXtape's Top <span id="top-n">5</span></div>
+        <div class="profile-grid" id="lineup"></div>
+      </div>
+    </section>
+
+    <!-- ============ SETLIST: cassette J-card ============ -->
+    <section id="setlist" class="section">
+      <h2 class="neon-h"><span>The Tracklist</span></h2>
+      <p class="section-note">A taste of what's on the tape. Requests? Rewind and ask.</p>
+      <div class="jcard" data-reveal>
+        <div class="jcard-spine"><span>miXtape</span><span class="spine-sub">SIDE A / SIDE B / BONUS</span></div>
+        <div class="jcard-sides" id="sides"></div>
+      </div>
+    </section>
+
+    <!-- ============ VIDEO: CRT + VHS spines ============ -->
+    <section id="tapes" class="section">
+      <h2 class="neon-h"><span>Live Tapes</span></h2>
+      <div class="tv-wrap" data-reveal>
+        <div class="tv">
+          <div class="tv-screen">
+            <video id="tv-video" playsinline controls preload="none"></video>
+            <div class="tv-osd" id="tv-osd">PLAY ▶</div>
+            <div class="tv-static" id="tv-static" aria-hidden="true"></div>
+          </div>
+          <div class="tv-panel">
+            <span class="tv-brand">MIXTRON</span>
+            <span class="tv-knob"></span><span class="tv-knob"></span>
+            <span class="tv-led"></span>
+          </div>
+        </div>
+        <div class="vhs-shelf" id="shelf" role="list" aria-label="Choose a clip"></div>
+      </div>
+    </section>
+
+    <!-- ============ GALLERY: digicam date stamps ============ -->
+    <section id="photos" class="section">
+      <h2 class="neon-h"><span>Photo Dump</span></h2>
+      <p class="section-note">Straight off the memory card. Click to blow it up.</p>
+      <div class="gallery" id="gallery"></div>
+    </section>
+
+    <!-- ============ SHOWS: LED board ============ -->
+    <section id="shows" class="section">
+      <h2 class="neon-h"><span>Tour Dates</span></h2>
+      <div class="led-board" data-reveal>
+        <div class="led-head"><span>DATE</span><span>VENUE</span><span>CITY</span><span></span></div>
+        <div id="shows-list"></div>
+      </div>
+    </section>
+
+    <!-- ============ BOOKING: IM window ============ -->
+    <section id="book" class="section">
+      <h2 class="neon-h"><span>Book miXtape</span></h2>
+      <div class="im-wrap" data-reveal>
+        <div class="win im">
+          <div class="win-title win-title--y2k">
+            <span>💬 Instant Message with miXtape</span>
+            <span class="win-btns"><i>_</i><i>□</i><i>×</i></span>
+          </div>
+          <div class="win-body im-body">
+            <div class="im-log" id="im-log"></div>
+            <div class="im-actions">
+              <a class="btn-aqua" id="mail-btn" href="#">✉ Send us an email</a>
+              <div class="socials" id="socials"></div>
+            </div>
+          </div>
+        </div>
+        <div class="buddy win">
+          <div class="win-title win-title--y2k"><span>Buddy List</span></div>
+          <div class="win-body">
+            <div class="buddy-group">▾ Band (<span id="buddy-count">5</span>/5)</div>
+            <ul id="buddies"></ul>
+            <div class="buddy-group">▾ You</div>
+            <ul><li><span class="dot dot-on"></span>next_party_host</li></ul>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="tape-counter" aria-label="Tape counter">
+      <span class="tc-label">TAPE COUNTER</span>
+      <span class="tc-digits" id="counter">000</span>
+    </div>
+    <div class="badges">
+      <span class="badge">Best viewed at 800×600</span>
+      <span class="badge badge-y2k">Y2K compliant ✓</span>
+      <span class="badge">Made w/ Notepad + ♥</span>
+    </div>
+    <div class="construction" aria-hidden="true"><span>🚧 ALWAYS UNDER CONSTRUCTION 🚧</span></div>
+    <p class="copy">© <span id="year">2026</span> miXtape · <a href="https://github.com/mixtape-summer">github.com/mixtape-summer</a></p>
+  </footer>
+
+  <!-- ============ Win98-style taskbar nav ============ -->
+  <nav class="taskbar" aria-label="Main">
+    <a href="#top" class="start-btn"><span class="start-ico">▶</span> miXtape</a>
+    <div class="task-items">
+      <a href="#about">About</a>
+      <a href="#band">Band</a>
+      <a href="#setlist">Songs</a>
+      <a href="#tapes">Video</a>
+      <a href="#photos">Photos</a>
+      <a href="#shows">Shows</a>
+      <a href="#book">Book</a>
+    </div>
+    <div class="tray"><span title="Volume">🔊</span><span id="clock">12:00 PM</span></div>
+  </nav>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox" hidden>
+    <button class="lb-btn lb-close" aria-label="Close">×</button>
+    <button class="lb-btn lb-prev" aria-label="Previous">‹</button>
+    <img alt="" id="lb-img">
+    <button class="lb-btn lb-next" aria-label="Next">›</button>
+  </div>
+
+  <script src="js/content.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
