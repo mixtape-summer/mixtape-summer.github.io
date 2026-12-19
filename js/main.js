@@ -143,11 +143,11 @@
   }
   $("#socials").innerHTML = C.socials.map((s) => `<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.label)}</a>`).join("");
   const chat = [
-    ["them", "miXtape", "hey!! u there?"],
-    ["you", "next_party_host", "ya whats up"],
-    ["them", "miXtape", "u need a band 4 ur wedding / bar / block party / reunion?? 🎸"],
-    ["you", "next_party_host", "omg maybe… what do u play"],
-    ["them", "miXtape", "80s, 90s, 2000s. all the hits. everyone dances. guaranteed* :)"],
+    ["them", "next_party_host", "hey!! u there?"],
+    ["you", "miXtape", "ya whats up"],
+    ["them", "next_party_host", "i need a band 4 who can get the party started 🎸"],
+    ["you", "miXtape", "omg... we r the band 4 that"],
+    ["them", "miXtape", "we play 80s, 90s, 2000s. all the hits. everyone dances. guaranteed* :)"],
     ["them", "miXtape", C.email ? `email us → ${C.email} and tell us the date!!` : "send us a message and tell us the date!!"],
   ];
   const log = $("#im-log");

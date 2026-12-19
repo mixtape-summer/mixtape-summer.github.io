@@ -7,18 +7,18 @@
 window.MIXTAPE = {
 
   // ---- Booking / contact -------------------------------------------
-  email: "", // TODO: e.g. "booking@yourdomain.com" — the email button hides until this is set
+  email: "mixtape.michiana@gmail.com", // TODO: e.g. "booking@yourdomain.com" — the email button hides until this is set
   socials: [
     // TODO: fill in and uncomment the ones you use
-    // { label: "Instagram", url: "https://instagram.com/yourhandle" },
-    // { label: "Facebook",  url: "https://facebook.com/yourpage" },
+    { label: "Instagram", url: "https://www.instagram.com/mixtape.summer" },
+    { label: "Facebook",  url: "https://www.facebook.com/mixtape.summer" },
     // { label: "TikTok",    url: "https://tiktok.com/@yourhandle" },
   ],
 
   // ---- Scrolling ticker under the hero -----------------------------
   ticker: [
     "★ NOW BOOKING 2027 ★",
-    "Weddings · Bars · Block parties · Festivals · Private events",
+    "Bars · Weddings · Block parties · Festivals · Private events",
     "80s ✦ 90s ✦ 2000s",
     "Be kind, rewind",
     "Press ▶ PLAY",
@@ -37,11 +37,11 @@ window.MIXTAPE = {
   // TODO: names + instruments. Photos are best guesses — swap `photo` to any file in assets/img.
   // `pos` sets which part of the photo shows in the square crop (CSS object-position).
   lineup: [
-    { name: "Member Name", role: "Guitar & Vocals", photo: "IMG_8380",  pos: "50% 25%", mood: "shredding" },
-    { name: "Member Name", role: "Lead Vocals",     photo: "IMG_8673",  pos: "45% 20%", mood: "belting it" },
-    { name: "Member Name", role: "Bass",            photo: "IMG_8806",  pos: "40% 25%", mood: "in the pocket" },
-    { name: "Member Name", role: "Vocals",          photo: "IMG_9559",  pos: "78% 20%", mood: "harmonizing" },
-    { name: "Member Name", role: "Drums",           photo: "IMG_9394",  pos: "40% 70%", mood: "keeping time" },
+    { name: "Seth", role: "Guitar and backup vocals", photo: "IMG_8380",  pos: "50% 25%", mood: "riffing" },
+    { name: "Tammy", role: "Vocals",     photo: "IMG_8673",  pos: "45% 20%", mood: "belting it" },
+    { name: "Matt", role: "Bass",            photo: "IMG_8806",  pos: "40% 25%", mood: "in the pocket" },
+    { name: "Kim", role: "Vocals and violin",          photo: "IMG_9559",  pos: "78% 20%", mood: "bringing the heat" },
+    { name: "Arnold", role: "Drums",           photo: "IMG_9394",  pos: "40% 70%", mood: "keeping time" },
   ],
 
   // ---- Setlist (the cassette J-card) -------------------------------
@@ -51,22 +51,22 @@ window.MIXTAPE = {
       "Don't Stop Believin' — Journey",
       "Livin' on a Prayer — Bon Jovi",
       "Girls Just Want to Have Fun — Cyndi Lauper",
-      "Jessie's Girl — Rick Springfield",
-      "You Shook Me All Night Long — AC/DC",
+      "Hungry Like The Wolf — Duran Duran",
+      "Come On Eileen — Dexys Midnight Runners",
     ]},
     { label: "SIDE B", title: "'90s Rewind", songs: [
       "Wannabe — Spice Girls",
       "Semi-Charmed Life — Third Eye Blind",
       "No Rain — Blind Melon",
       "You Oughta Know — Alanis Morissette",
-      "Bye Bye Bye — *NSYNC",
+      "Enter Sandman — Metallica",
     ]},
     { label: "BONUS", title: "Y2K Tracks", songs: [
       "Mr. Brightside — The Killers",
-      "Since U Been Gone — Kelly Clarkson",
+      "Good 4 U — Olivia Rodrigo",
       "Hey Ya! — OutKast",
-      "Complicated — Avril Lavigne",
-      "Seven Nation Army — The White Stripes",
+      "Sk8er Boi — Avril Lavigne",
+      "Fireball — Pitbull",
     ]},
   ],
 
@@ -74,7 +74,7 @@ window.MIXTAPE = {
   // Add upcoming gigs here; past dates hide automatically.
   // Format: { date: "2027-06-12", venue: "Venue Name", city: "City, ST", link: "https://..." }
   shows: [
-    // TODO
+    { date: "2027-04-02", venue: "Colupa's", city: "Granger, IN", link: "https://..." }
   ],
 
   // ---- Video clips (assets/video/<file>.mp4 + .jpg poster) ---------
