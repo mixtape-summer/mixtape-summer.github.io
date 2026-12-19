@@ -9,14 +9,13 @@ A plain static site (HTML, CSS and JS, no build step) that mixes 80s synthwave, 
 Almost everything lives in **`js/content.js`**: email, social links, ticker text, the About blurb, band members, the setlist, shows, video clips and the photo list. Search for `TODO` to find the placeholders.
 
 - **Shows:** add `{ date: "2027-06-12", venue: "...", city: "...", link: "..." }`. Past dates hide on their own.
-- **Photos:** put `NAME.jpg` (about 1600px on the long side) and `NAME_sm.jpg` (about 640px) in `assets/img/`, then add `{ file: "NAME", date: "", alt: "..." }`.
-- **Videos:** put `NAME.mp4` (H.264, 720p) and a poster `NAME.jpg` in `assets/video/`, then add it to `clips`.
-
-To shrink a new phone video:
+- **New photos or videos:** run the converter from this folder. It handles JPG, PNG, HEIC, MP4 and MOV, turns photos upright, writes the web-sized copies into `assets/`, and prints the lines to paste into `photos` or `clips` in `js/content.js`:
 
 ```bash
-ffmpeg -i input.mp4 -vf "scale=-2:1280" -c:v libx264 -crf 27 -preset slow -c:a aac -b:a 112k -movflags +faststart assets/video/NAME.mp4
+python3 tools/prep_media.py ../images/NEW_PHOTO.heic ../video/NEW_CLIP.mp4
 ```
+
+  Then replace the `TODO` alt text with a short description of each photo. The `date` stamp comes from the filename, which may be when the file was saved rather than when it was taken, so check it.
 
 ## Preview locally
 

@@ -90,6 +90,7 @@ window.MIXTAPE = {
     { file: "PXL_20261129_040702273", label: "LIVE 11.29.26 · TAPE 9" },
     { file: "PXL_20261129_040724438", label: "LIVE 11.29.26 · TAPE 10" },
     { file: "PXL_20261129_041229712", label: "LIVE 11.29.26 · TAPE 11" },
+    { file: "VID_20261218_162111", label: "LIVE · TAPE 12" },
   ],
 
   // ---- Photo gallery (assets/img/<file>.jpg and <file>_sm.jpg) -----
@@ -99,6 +100,8 @@ window.MIXTAPE = {
     { file: "IMG_8673",  date: "", alt: "Singer pointing to the sky mid-song" },
     { file: "PXL_20261129_030354242", date: "'26 11 29", alt: "Packed dance floor at a pub show" },
     { file: "IMG_9736",  date: "", alt: "Guitarist silhouetted against green fireworks" },
+    { file: "IMG_20261218_162125", date: "", alt: "Drummer at his kit during a home practice, with a curly-haired dog" },
+    { file: "IMG_20261218_162122", date: "", alt: "Guitarist playing in a sunny living room while a curly-haired dog says hello" },
     { file: "IMG_8380",  date: "", alt: "Guitarist playing on an outdoor stage" },
     { file: "IMG_20260829_223114", date: "'26 08 29", alt: "Fireworks bursting over the stage" },
     { file: "IMG_9559",  date: "", alt: "Two singers at the mics under blue light" },
