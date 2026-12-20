@@ -39,9 +39,9 @@ window.MIXTAPE = {
   lineup: [
     { name: "Seth", role: "Guitar and backup vocals", photo: "IMG_8380",  pos: "50% 25%", mood: "riffing" },
     { name: "Tammy", role: "Vocals",     photo: "IMG_8673",  pos: "45% 20%", mood: "belting it" },
-    { name: "Matt", role: "Bass",            photo: "IMG_8806",  pos: "40% 25%", mood: "in the pocket" },
+    { name: "Matt", role: "Bass",            photo: "IMG_2966",  pos: "40% 25%", mood: "in the pocket" },
     { name: "Kim", role: "Vocals and violin",          photo: "IMG_9559",  pos: "78% 20%", mood: "bringing the heat" },
-    { name: "Arnold", role: "Drums",           photo: "IMG_9394",  pos: "40% 70%", mood: "keeping time" },
+    { name: "Arnold", role: "Drums",           photo: "IMG_20261219_232940",  pos: "40% 70%", mood: "keeping time" },
   ],
 
   // ---- Setlist (the cassette J-card) -------------------------------
@@ -123,5 +123,10 @@ window.MIXTAPE = {
     { file: "PXL_20261129_040343780", date: "'26 11 29", alt: "Band and crowd under blue lights" },
     { file: "PXL_20261129_041227794", date: "'26 11 29", alt: "Crowd dancing near the stage" },
     { file: "PXL_20261129_030357482", date: "'26 11 29", alt: "Dancers on the floor at the pub" },
+    { file: "IMG_20261219_232931", date: "'26 12 19", alt: "" },
+    { file: "IMG_20261219_232936", date: "'26 12 19", alt: "" },
+    { file: "IMG_20261219_232940", date: "'26 12 19", alt: "" },
+    { file: "IMG_20261219_232946", date: "'26 12 19", alt: "" },
+    { file: "IMG_20261219_232949", date: "'26 12 19", alt: "" },
   ],
 };
