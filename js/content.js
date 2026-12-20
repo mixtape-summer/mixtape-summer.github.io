@@ -37,10 +37,10 @@ window.MIXTAPE = {
   // TODO: names + instruments. Photos are best guesses — swap `photo` to any file in assets/img.
   // `pos` sets which part of the photo shows in the square crop (CSS object-position).
   lineup: [
-    { name: "Seth", role: "Guitar and backup vocals", photo: "IMG_8380",  pos: "50% 25%", mood: "riffing" },
+    { name: "Seth", role: "Guitar & backup vocals", photo: "IMG_8380",  pos: "50% 25%", mood: "riffing" },
     { name: "Tammy", role: "Vocals",     photo: "IMG_8673",  pos: "45% 20%", mood: "belting it" },
     { name: "Matt", role: "Bass",            photo: "IMG_2966",  pos: "40% 25%", mood: "in the pocket" },
-    { name: "Kim", role: "Vocals and violin",          photo: "IMG_9559",  pos: "78% 20%", mood: "bringing the heat" },
+    { name: "Kim", role: "Vocals & violin",          photo: "IMG_9559",  pos: "78% 20%", mood: "bringing the heat" },
     { name: "Arnold", role: "Drums",           photo: "IMG_20261219_232940",  pos: "40% 70%", mood: "keeping time" },
   ],
 
